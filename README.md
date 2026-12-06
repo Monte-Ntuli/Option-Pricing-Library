@@ -2,9 +2,9 @@
 
 Vanilla option pricing in **C#** and **Python** — Black-Scholes, binomial trees and Monte Carlo — with Greeks, and a test suite that proves the methods agree with each other and with textbook values.
 
-<!-- After your first push, replace YOUR-USERNAME and uncomment the badge:
+
 [![CI](https://github.com/YOUR-USERNAME/option-pricing-lib/actions/workflows/ci.yml/badge.svg)](https://github.com/Monte-Ntuli/option-pricing-lib/actions/workflows/ci.yml)
--->
+
 
 ## What it does
 
