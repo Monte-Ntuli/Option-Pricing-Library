@@ -1,0 +1,15 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>OptionPricing.Core</RootNamespace>
+    <Description>Vanilla option pricing: Black-Scholes, binomial trees and Monte Carlo, with Greeks.</Description>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <!-- Do not require XML doc comments on every public member yet. -->
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="OptionPricing.Tests" />
+  </ItemGroup>
+
+</Project>

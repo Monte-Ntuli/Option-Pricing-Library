@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/samples/">
+    <Project Path="samples/OptionPricing.Demo/OptionPricing.Demo.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/OptionPricing.Core/OptionPricing.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/OptionPricing.Tests/OptionPricing.Tests.csproj" />
+  </Folder>
+</Solution>
